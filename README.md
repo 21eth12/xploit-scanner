@@ -3,12 +3,12 @@
 ## Description
 A Python-based automated network auditor. This tool wraps the powerful Nmap engine to perform service version detection and OS fingerprinting, then parses the results to provide **defensive security recommendations**.
 
-## ⚡ Features
+## Features
 - **Automated Scanning:** Runs Nmap with `-sV` (Version) and `-O` (OS Detection).
 - **Intelligent Parsing:** Extracts open ports and service banners using Regex.
 - **Defensive Context:** Automatically suggests hardening steps for common services like SSH, SMB, and HTTP.
 
-## 🛠️ Usage
+## Usage
 **Note:** This tool requires `nmap` installed on the system (Pre-installed on Kali).
 
 
